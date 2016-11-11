@@ -1,3 +1,4 @@
+#main.cpp
 	struct Vec2
 	{
 		Vec2(int x_ = 0, int y_ = 0) :x(x_), y(y_) {}
@@ -69,19 +70,16 @@
 	}
 
 
-test.lua
-    a = haha.Vec2()
-    b = haha.Vec2()
-    c = haha.Vec2()
-    c.x = 2
-    c.y =2
-    a.x = 1
-    b.y = 1
-    c = a+b
-    c = a-b
-    c = a * 10
-    c = a / 10
-    c = a == b
-    c = a < b
-    c = a<=b
+#test.lua
+        a = haha.Vec2()
+        b = haha.Vec2()
 
+        a.x = 1
+        b.y = 1
+        c = a+b
+        c = a-b
+        c = a * 10
+        c = a / 10
+        c = a == b
+        c = a < b
+        c = a<=b
