@@ -67,3 +67,21 @@
 
 		return 0;
 	}
+
+
+test.lua
+    a = haha.Vec2()
+    b = haha.Vec2()
+    c = haha.Vec2()
+    c.x = 2
+    c.y =2
+    a.x = 1
+    b.y = 1
+    c = a+b
+    c = a-b
+    c = a * 10
+    c = a / 10
+    c = a == b
+    c = a < b
+    c = a<=b
+
